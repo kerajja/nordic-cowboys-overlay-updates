@@ -3,12 +3,12 @@
   "product": "Nordic Cowboys Overlay",
   "channel": "stable",
   "status": "published",
-  "version": "2.3.7",
+  "version": "2.3.8",
   "minimum_supported_version": "2.3.0",
-  "release_name": "Nordic Cowboys Overlay 2.3.7",
-  "release_notes": "Korjaus automaattiseen päivitykseen: asennusohjelman käynnistys ja valmistumisen odotus sekä overlayn uudelleenkäynnistys asennuksen jälkeen.",
-  "published_at": "2026-11-05T08:28:25Z",
-  "download_url": "https://github.com/kerajja/nordic-cowboys-overlay-updates/releases/download/v2.3.7/Nordic.Cowboys.Overlay.Setup.exe",
-  "sha256": "d9cd8df4158d69268f8f017705477644aa185602b31eb6f585871de0299a4d5f",
+  "release_name": "Nordic Cowboys Overlay 2.3.8",
+  "release_notes": "Testatun Beta14:n toiminnot virallisessa Stable-versiossa: F9-asetukset, valittavat mittarit ja keikkatilastot. Ei edessä ajavan etäisyysmittaria tai livekarttahakua. GPS-reittimatka ja ETA säilyvät. Sulje ETS2 asennusta varten.",
+  "published_at": "2026-12-04T14:02:21Z",
+  "download_url": "https://github.com/kerajja/nordic-cowboys-overlay-updates/releases/download/v2.3.8/Nordic.Cowboys.Overlay.Setup.exe",
+  "sha256": "c47f1e9265f2fe8d939d351dc557c788d2f7f488d8f33b10b48197568d54d12f",
   "package_format": "exe"
 }
