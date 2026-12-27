@@ -3,12 +3,12 @@
   "product": "Nordic Cowboys Overlay",
   "channel": "stable",
   "status": "published",
-  "version": "2.3.11",
+  "version": "2.3.12",
   "minimum_supported_version": "2.3.0",
-  "release_name": "Nordic Cowboys Overlay 2.3.11",
-  "release_notes": "ETS2- ja ATS-tuki, pelikohtainen telemetria ja TrucksBook-keikkalaskurit. Rigi tunnistetaan tavallisessa rahtikeikassa ja ilman aktiivista keikkaa. Automaattinen käynnistys ja sulkeutuminen molempien pelien mukana. Sulje ETS2 ja ATS asennusta varten. ATS:n varsinaista pelitestiä ei ole tehty.",
-  "published_at": "2026-12-27T18:00:40Z",
-  "download_url": "https://github.com/kerajja/nordic-cowboys-overlay-updates/releases/download/v2.3.11/Nordic.Cowboys.Overlay.Setup.exe",
-  "sha256": "a7260c14e2d380d8af6e6b1c6739af5993368612ffb9c1898467ad4563118b95",
+  "release_name": "Nordic Cowboys Overlay 2.3.12",
+  "release_notes": "Selkeämmät käynnistysasetukset: Pelin mukana, ETS2 / ATS ja Päällä / Pois näkyvät kokonaan. Kytkimet omalla rivillään ja parempi tekstikontrasti. Myös Avaa asetukset / Pelin alkaessa näkyy kokonaan. Sulje ETS2 ja ATS asennusta varten.",
+  "published_at": "2026-12-27T21:15:58Z",
+  "download_url": "https://github.com/kerajja/nordic-cowboys-overlay-updates/releases/download/v2.3.12/Nordic.Cowboys.Overlay.Setup.exe",
+  "sha256": "9b8a70f6025f9c31fbf3d6ff67c61630dc52954818d435ef08bb4761adbb7841",
   "package_format": "exe"
 }
