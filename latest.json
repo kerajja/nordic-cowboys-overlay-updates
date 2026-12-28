@@ -3,12 +3,12 @@
   "product": "Nordic Cowboys Overlay",
   "channel": "stable",
   "status": "published",
-  "version": "2.3.12",
+  "version": "2.3.13",
   "minimum_supported_version": "2.3.0",
-  "release_name": "Nordic Cowboys Overlay 2.3.12",
-  "release_notes": "Selkeämmät käynnistysasetukset: Pelin mukana, ETS2 / ATS ja Päällä / Pois näkyvät kokonaan. Kytkimet omalla rivillään ja parempi tekstikontrasti. Myös Avaa asetukset / Pelin alkaessa näkyy kokonaan. Sulje ETS2 ja ATS asennusta varten.",
-  "published_at": "2026-12-27T21:15:58Z",
-  "download_url": "https://github.com/kerajja/nordic-cowboys-overlay-updates/releases/download/v2.3.12/Nordic.Cowboys.Overlay.Setup.exe",
-  "sha256": "9b8a70f6025f9c31fbf3d6ff67c61630dc52954818d435ef08bb4761adbb7841",
+  "release_name": "Nordic Cowboys Overlay 2.3.13",
+  "release_notes": "Korjaa HaulMP:n multidrop-tiedon palautumisen: keikkalukija hakee tuoreen tilan uudelleen, jos tietovirta on jäänyt ilman palvelinyhteyttä tai aktiivisen keikan aloitustietoa. Aktiivista multidrop-keikkaa ei katkaista ajastetusti. Sulje ETS2 ja ATS asennusta varten.",
+  "published_at": "2026-12-28T14:50:05Z",
+  "download_url": "https://github.com/kerajja/nordic-cowboys-overlay-updates/releases/download/v2.3.13/Nordic.Cowboys.Overlay.Setup.exe",
+  "sha256": "e5a763322716a04628a03200d1780bb76e14928ee15bf21cd254c7acbbebcb5c",
   "package_format": "exe"
 }
